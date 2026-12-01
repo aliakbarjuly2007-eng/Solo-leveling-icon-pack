@@ -1,11 +1,6 @@
 name: Build Solo Leveling APK
 
-on:
-  workflow_dispatch:
-  push:
-    paths:
-      - 'Solo_Leveling_Android_IconPack_Project.zip'
-      - '.github/workflows/main.yml'
+on: [workflow_dispatch]
 
 jobs:
   build:
